@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Tí ❤️</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card" id="main-card">
+        <div id="pantalla-cuerda">
+            <div id="cuerda-completa" onmousedown="iniciarArrastre(event)" ontouchstart="iniciarArrastre(event)">
+                <div class="hilo"></div>
+                <div class="rectangulo-tirador">
+                    <div class="ojitos">..</div>
+                </div>
+            </div>
+            <p class="texto-guia">Hola amor, tira de la cuerda Noe...</p>
+            <div class="corazon-decorativo">❤️</div>
+        </div>
+
+        <div id="pantalla-pregunta" class="hidden">
+            <h2 class="titulo-pregunta">¿Quieres ser mi San Valentín?</h2>
+            <div class="contenedor-conejos">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueXF4eXF4eXF4eXF4eXF4eXF4eXF4eXF4eXF4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Conejitos">
+            </div>
+            <div class="area-botones">
+                <button id="btn-si" onclick="mostrarFinal()">¡Si!</button>
+                <button id="btn-no">No</button>
+            </div>
+            <div class="corazon-decorativo-bajo">❤️</div>
+        </div>
+
+        <div id="pantalla-final" class="hidden">
+            <h2 class="titulo-final">¡Sabía que dirías que sí!</h2>
+            <p class="subtitulo-final">Cuanto más tiempo estoy contigo, más te amo.</p>
+            <div class="mensaje-te-amo">Te amo</div>
+            <div class="ramo-flores">💐</div>
+            <div class="corazon-final">❤️</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
